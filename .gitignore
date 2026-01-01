@@ -26,5 +26,3 @@ StereoShaper_artefacts/
 .DS_Store
 Thumbs.db
 
-# JUCE (if not submodule, but we are making it one)
-# third-party/JUCE/  <-- Do NOT ignore this if we want it as submodule

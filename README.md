@@ -2,6 +2,10 @@
 
 This is a JUCE-based VST3 plugin that mimics the functionality of the Fruity Stereo Shaper.
 
+<p align="center">
+  <img src="Stereo-Shaper.png" alt="Stereo-Shaper.png" />
+</p>
+
 ## Features
 
 - **4 Mixing Sliders**: Control the level of Left->Left, Left->Right, Right->Left, and Right->Right mixing.
@@ -15,7 +19,7 @@ This is a JUCE-based VST3 plugin that mimics the functionality of the Fruity Ste
 ## Build Instructions
 
 ### Prerequisites
-- **Visual Studio 2022 or 2026** with "Desktop development with C++" workload installed. (JUCE requires MSVC on Windows; MinGW is not supported).
+- Windows: **Visual Studio 2022 or 2026** with "Desktop development with C++" workload installed. (JUCE requires MSVC on Windows; MinGW is not supported).
 - CMake (3.15 or higher)
 - Git
 - Ninja (Recommended for faster builds)
