@@ -1,0 +1,30 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+StereoShaper_artefacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.cache
+*.ipch
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+.clangd/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# JUCE (if not submodule, but we are making it one)
+# third-party/JUCE/  <-- Do NOT ignore this if we want it as submodule
